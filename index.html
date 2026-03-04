@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>42 Degrees | The Wright St. & Elkhorn Flagship Cannabis Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,900;1,400&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #d4af37; --bg: #0a0a0a; --glass: rgba(255, 255, 255, 0.03); }
+        body { background-color: var(--bg); color: #e5e5e5; font-family: 'Inter', sans-serif; line-height: 1.8; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Bodoni Moda', serif; letter-spacing: -0.02em; }
+        
+        /* Premium Anchor Styling */
+        .kw-link { 
+            color: var(--accent); 
+            text-decoration: none; 
+            font-weight: 700;
+            position: relative;
+            transition: 0.3s;
+        }
+        .kw-link::after {
+            content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0;
+            background-color: white; transition: 0.3s;
+        }
+        .kw-link:hover::after { width: 100%; }
+        .kw-link:hover { color: #fff; }
+
+        .parallax-hero {
+            background: linear-gradient(to bottom, rgba(10,10,10,0.4), rgba(10,10,10,1)), 
+                        url('https://42degrees.com/wp-content/uploads/2021/10/5023-Center-Street-Omaha-NE-Storefront-1.webp');
+            background-attachment: fixed; background-size: cover; background-position: center;
+        }
+        .section-padding { padding: 120px 0; }
+        .glass-panel { background: var(--glass); border: 1px solid rgba(255,255,255,0.05); backdrop-filter: blur(10px); }
+        .text-justify { text-align: justify; }
+        .drop-cap::first-letter {
+            font-family: 'Bodoni Moda'; font-size: 6rem; float: left; line-height: 1;
+            padding-right: 15px; color: var(--accent); font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 py-8 px-10 flex justify-between items-center transition-all duration-500 bg-black/80 backdrop-blur-md border-b border-white/5">
+        <div class="flex items-center gap-12">
+            <a href="https://42degrees.com/">
+                <img src="https://42degrees.com/wp-content/uploads/2020/08/42-degrees-logo-plain.svg" alt="42 Degrees Logo" class="h-10 brightness-0 invert">
+            </a>
+            <div class="hidden lg:flex gap-8 text-[10px] font-bold uppercase tracking-[0.4em] text-zinc-500">
+                <a href="#about" class="hover:text-white transition">The Collective</a>
+                <a href="#catalog" class="hover:text-white transition">The Catalog</a>
+                <a href="#vapors" class="hover:text-white transition">Vapor Science</a>
+                <a href="#visit" class="hover:text-white transition">Concierge</a>
+            </div>
+        </div>
+        <a href="tel:4025028880" class="text-xs font-bold tracking-widest text-accent border border-accent/30 px-6 py-2 hover:bg-accent hover:text-black transition">402.502.8880</a>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center parallax-hero overflow-hidden">
+        <div class="z-10 text-center max-w-5xl px-6">
+            <span class="text-accent uppercase tracking-[1em] text-xs font-bold mb-8 block">West Omaha • Elkhorn • Wright St.</span>
+            <h1 class="text-7xl md:text-9xl font-black text-white italic leading-none mb-10">42 Degrees<br>Obsidian</h1>
+            <p class="text-xl md:text-2xl text-zinc-400 font-light max-w-3xl mx-auto leading-relaxed">
+                Reimagining botanical retail at the <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">42 Degrees - Omaha Wright</a> flagship location.
+            </p>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <div class="w-px h-20 bg-gradient-to-b from-accent to-transparent"></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section-padding px-6">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+                <div class="space-y-12">
+                    <h2 class="text-5xl md:text-7xl font-light leading-tight">The <span class="italic font-bold text-accent">Evolution</span> of Omaha Cannabis</h2>
+                    <div class="text-zinc-400 text-lg space-y-8 text-justify leading-loose">
+                        <p class="drop-cap">Looking for a trusted place to explore high-quality cannabis products in Omaha? 42 Degrees – Omaha Wright is a well-known local destination for THC, CBD, and premium smoking accessories. Conveniently located in Southwest Omaha, this store has built a strong reputation for knowledgeable staff, carefully selected products, and a welcoming retail environment. Whether you're searching for THC drinks, lab-tested edibles, CBD wellness solutions, or a reliable <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">42 Degrees Elkhorn dispensary</a>, 42 Degrees offers a curated experience designed around safety, quality, and customer education.</p>
+                        
+                        <p>Our presence as a <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">42 Degrees cannabis dispensary in Omaha</a> is defined by a commitment to the "Golden Mean"—the perfect balance between clinical safety and lifestyle luxury. We serve a sophisticated clientele in the Wright St. and Elkhorn corridors who demand more than just a product; they demand a pedigree of excellence. Every cultivar on our shelves is the result of rigorous genetic selection, and every tincture is backed by a certificate of analysis (COA).</p>
+
+                        <p>In the heart of West Omaha, we have created a space where the stigma of the past is replaced by the science of the future. We understand that our guests are often balancing high-stress careers, family lives, and fitness goals. Our role is to provide the botanical tools—from Delta-9 THC seltzers to broad-spectrum CBD topicals—that allow for seamless integration into a modern, high-performance lifestyle. We invite you to step into a store designed for the future of Omaha.</p>
+                    </div>
+                </div>
+                <div class="lg:sticky lg:top-32">
+                    <img src="https://42degrees.com/wp-content/uploads/2022/12/42-Degrees-Delta-V3.png" alt="Premium Curation" class="w-full rounded-sm grayscale hover:grayscale-0 transition duration-1000 border border-white/10 p-4 bg-zinc-900 shadow-2xl">
+                    <div class="mt-8 p-10 glass-panel border-l-4 border-accent">
+                        <p class="italic text-zinc-300 font-light">"Our mission is to bridge the gap between ancient botanical wisdom and modern laboratory precision. In West Omaha, we are the stewards of this transition."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog" class="section-padding bg-zinc-950 border-y border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-10">
+                    <div class="max-w-2xl">
+                        <h2 class="text-6xl md:text-8xl mb-8">The <span class="text-accent italic">Collection.</span></h2>
+                        <p class="text-zinc-500 uppercase tracking-widest text-sm">A definitive <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link text-white">THC dispensary near Elkhorn</a></p>
+                    </div>
+                    <a href="#visit" class="px-10 py-4 border border-zinc-800 text-[10px] font-bold uppercase tracking-[0.4em] hover:bg-white hover:text-black transition">Explore All Categories</a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-1px bg-zinc-800 border border-zinc-800">
+                    <div class="bg-zinc-950 p-16 space-y-8 hover:bg-zinc-900 transition duration-500">
+                        <img src="https://42degrees.com/wp-content/uploads/elementor/thumbs/IMG_5193-qg190j4w5778fopeu6rjl82dzwvdma7o17x3v90bgw.png" alt="Smoke Shop" class="h-40 w-full object-contain mb-10">
+                        <h3 class="text-3xl italic">The Gallery</h3>
+                        <p class="text-zinc-500 text-justify">The <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">42 Degrees Omaha smoke shop</a> inventory represents a convergence of form and function. We carry scientific glass, quartz bangers, and artisan-blown pieces that serve as functional art.</p>
+                    </div>
+                    <div class="bg-zinc-950 p-16 space-y-8 hover:bg-zinc-900 transition duration-500">
+                        <div class="h-40 flex items-center justify-center">
+                            <span class="text-8xl font-black text-white/5">Hemp</span>
+                        </div>
+                        <h3 class="text-3xl italic">Botanicals</h3>
+                        <p class="text-zinc-500 text-justify">Discover <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">Kratom and THC products at 42 Degrees</a>. Our team meticulously sources every extract, focusing on clean solvents and full-spectrum cannabinoid profiles for maximum efficacy.</p>
+                    </div>
+                    <div class="bg-zinc-950 p-16 space-y-8 hover:bg-zinc-900 transition duration-500">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnnehj61KDc-WRRRIancwOOPfPvFa7QADfOw&s" alt="Wellness" class="h-40 w-full object-cover opacity-50 hover:opacity-100 transition">
+                        <h3 class="text-3xl italic">Reserve Flower</h3>
+                        <p class="text-zinc-500 text-justify">As a premier <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">Weed dispensary in West Omaha</a>, we specialize in high-CBD and legal THC cultivars that prioritize terpene preservation and aromatic depth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vapors" class="section-padding px-6">
+            <div class="max-w-5xl mx-auto space-y-24">
+                <div class="text-center space-y-6">
+                    <h2 class="text-7xl md:text-9xl italic font-black text-white/20 uppercase">Vapor Lounge</h2>
+                    <h3 class="text-4xl md:text-6xl text-white">The Precision of Air.</h3>
+                </div>
+
+                <div class="text-xl text-zinc-400 space-y-12 text-justify leading-relaxed">
+                    <p>Consistency is the hallmark of a master. At the <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">Omaha vape shop – 42 Degrees</a>, we have curated an environment specifically for the enthusiast who understands the nuances of temperature control, airflow, and resistance. Vaporization is not merely an alternative; it is a refined method of delivery that requires the highest tier of hardware. Our Wright St. location serves as the regional hub for high-performance mods, premium pod systems, and innovative concentrate vaporizers.</p>
+                    
+                    <p>For those searching for <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link text-white font-bold">Vape stores near me in Elkhorn</a>, our reputation is built on the pillars of safety and variety. We are exclusive carriers of <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">Premium vape juice and cannabis in Omaha</a>, offering flavors that range from complex, barrel-aged tobaccos to refreshing, single-origin fruit botanicals. Every juice line is selected for its clean-burning properties and pharmaceutical-grade ingredients.</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 py-10">
+                        <div class="bg-zinc-900 p-12 border-t-2 border-accent">
+                            <h4 class="text-2xl mb-4 italic text-white">Hardware Purity</h4>
+                            <p class="text-sm">We carry only genuine brands that adhere to international battery safety and material standards. No clones, no compromises.</p>
+                        </div>
+                        <div class="bg-zinc-900 p-12 border-t-2 border-accent">
+                            <h4 class="text-2xl mb-4 italic text-white">E-Liquid Curation</h4>
+                            <p class="text-sm">Our selection is curated by flavor specialists who prioritize high-purity VG/PG bases and diacetyl-free aromatic compounds.</p>
+                        </div>
+                    </div>
+
+                    <p>If you are looking for <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">42 Degrees near me for vapes and THC</a>, you are seeking a level of transparency that only a flagship store can provide. We provide a tailored experience where our staff explains the molecular interaction of specific cannabinoids within various vaporization temperatures. This data-driven approach ensures that whether you are using a portable dry-herb vaporizer or a high-wattage sub-ohm tank, you are achieving the exact metabolic result you desire.</p>
+                    
+                    <p>The West Omaha lifestyle is fast-paced and demands reliability. Our commitment to you is that every product—from <a href="https://sites.google.com/view/42-degrees-omaha-wright/" class="kw-link">Premium vape juice and cannabis in Omaha</a> to the smallest replacement coil—is checked for quality before it hits our shelves. In an industry of rapid change, 42 Degrees remains your constant, providing the Elkhorn and Wright St. communities with a safe, upscale, and highly professional environment to explore the science of vapor.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="visit" class="section-padding bg-zinc-100 text-black">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="space-y-12">
+                    <h2 class="text-6xl md:text-8xl font-black italic tracking-tighter">Visit the <br>Flagship.</h2>
+                    <p class="text-lg text-zinc-600 max-w-md">"42 Degrees – Omaha Wright is a well-known local destination for THC, CBD, and premium smoking accessories. We serve the West Omaha community with pride."</p>
+                    
+                    <div class="space-y-8 pt-10 border-t border-black/10">
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-2">Entity</p>
+                            <p class="text-3xl font-black">42 Degrees</p>
+                        </div>
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-2">GPS Coordinates</p>
+                            <p class="text-xl">18460 Wright St #3, Omaha, NE 68130</p>
+                        </div>
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-2">Concierge Desk</p>
+                            <p class="text-4xl font-black">(402) 502-8880</p>
+                        </div>
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-2">Digital Portal</p>
+                            <p class="text-lg italic font-light">https://42degrees.com/</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h-[750px] shadow-[0_50px_100px_rgba(0,0,0,0.3)] border-[20px] border-white grayscale hover:grayscale-0 transition duration-1000">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000.5049144956715!2d-96.12024679999999!3d41.2325583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8793f3ae1803e19b%3A0x43654e39344cbd14!2s2924%20S%20132nd%20St%2C%20Omaha%2C%20NE%2068144!5e0!3m2!1sen!2sus!4v1772620735140!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-24 bg-black text-white border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <img src="https://42degrees.com/wp-content/uploads/2020/08/42-degrees-logo-plain.svg" alt="42 Degrees" class="h-12 mx-auto mb-16 brightness-0 invert opacity-30">
+            <div class="flex flex-wrap justify-center gap-12 text-[10px] font-bold uppercase tracking-[0.5em] text-zinc-600 mb-16">
+                <a href="#about" class="hover:text-accent">Legacy</a>
+                <a href="#catalog" class="hover:text-accent">Products</a>
+                <a href="#vapors" class="hover:text-accent">Vapor</a>
+                <a href="#visit" class="hover:text-accent">Concierge</a>
+            </div>
+            <p class="text-[9px] text-zinc-800 uppercase tracking-[1.5em] mb-8 font-black">Quality • Transparency • Science</p>
+            <p class="text-[10px] text-zinc-700 max-w-2xl mx-auto uppercase tracking-[0.2em] leading-loose">
+                Operating under the 2018 Farm Bill. All products are hemp-derived. Must be 21+ to enter. Use responsibly. 42 Degrees Omaha Wright | Elkhorn.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
